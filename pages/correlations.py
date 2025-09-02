@@ -53,7 +53,7 @@ fig_scatter = px.scatter(
     size="YrGPA",
     color="YrGPA",
     hover_name="YrGPA",
-    size_max=60,
+    size_max=10,
 )
 
 def set_absences_interval(absences):
